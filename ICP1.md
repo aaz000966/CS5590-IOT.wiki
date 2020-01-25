@@ -6,6 +6,10 @@ The goal was to analyze a circuit and administer the fix. The end product is to 
 
 Connected the circuit as was provided. We realized the button was never sending input to the arduino, so the lights behaved unexpectedly. We connected the missing wire such that button could send a signal. Then we tweaked the lights and delays such that they behaved like a traffic light.
 
+![](https://github.com/aaz000966/CS5590-IOT/blob/master/ICP1/Documents/Annotation%202020-01-24%20195003.png)
+
+![](https://github.com/aaz000966/CS5590-IOT/blob/master/ICP1/Documents/Annotation%202020-01-24%20195150.png)
+
 # Conclusion
 
 We learned:
