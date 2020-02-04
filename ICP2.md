@@ -3,4 +3,6 @@ Hi there everyone, this ICP is to guide us to connect an Arduino to the internet
 ## Objectives
 * Configure the circuit given to work functionally with the code provided
 * send information from our sensor to ThingSpeak via a Wifi Module 
+## Images 
 
+![](https://github.com/aaz000966/CS5590-IOT/blob/master/ICP2/Documents/2020-02-03.jpg)
