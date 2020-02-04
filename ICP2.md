@@ -16,4 +16,4 @@ Circuit Given
 ********
 
 ## Conclusion
-This ICP is a  
+This ICP is a
