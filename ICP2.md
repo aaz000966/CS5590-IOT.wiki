@@ -6,3 +6,14 @@ Hi there everyone, this ICP is to guide us to connect an Arduino to the internet
 ## Images 
 
 ![](https://github.com/aaz000966/CS5590-IOT/blob/master/ICP2/Documents/2020-02-03.jpg)
+
+Circuit Given 
+
+![](https://github.com/aaz000966/CS5590-IOT/blob/master/ICP2/Documents/Annotation%202020-02-03%20200907.png)
+
+## Videos 
+
+********
+
+## Conclusion
+This ICP is a  
