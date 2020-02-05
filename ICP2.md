@@ -7,7 +7,7 @@ Hi there everyone, this ICP is to guide us to connect an Arduino to the internet
 
 ![](https://github.com/aaz000966/CS5590-IOT/blob/master/ICP2/Documents/2020-02-03.jpg)
 
-Circuit Given 
+Circuit Given (We had to change this circuit and use another board with a Wifi module built-in since most of the modules given in the class are fried and that includes some modules we've bought for the sake of this ICP)
 
 ![](https://github.com/aaz000966/CS5590-IOT/blob/master/ICP2/Documents/Annotation%202020-02-03%20200907.png)
 
@@ -16,4 +16,4 @@ Circuit Given
 ********
 
 ## Conclusion
-This ICP is a
+We've found the wifi modules not really efficient since they are easy to be destroyed or fried, we're thinking of using an ethernet shield in the future to avoid these cases. sntc2
