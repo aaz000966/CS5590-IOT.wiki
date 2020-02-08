@@ -8,6 +8,8 @@ Hi and welcome! In this ICP, we are required to make a weather station based on 
 * Connect the station to thingSpeak for visualization 
 # Images
 
+![](https://github.com/aaz000966/CS5590-IOT/blob/master/ICP3/Documents/2020-02-07.jpg)
+
 # Video 
 https://youtu.be/zL1DqbNCbNw
 
