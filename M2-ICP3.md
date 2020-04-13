@@ -2,7 +2,8 @@ Greetings...
 #  introduction
 ### In this ICP, the students are required to build a car robot kit by ELEGOO. 
 
-![](https://github.com/aaz000966/CS5590-IOT/blob/master/ICP10/Source/IMG_20200412_171614.jpg)
+![](https://github.com/aaz000966/CS5590-IOT/blob/master/ICP10/Documents/IMG_20200412_171614.jpg)
+
 # process
 ### The following pictures show the process of building the robot. In addition to the materials provided by the instructor, there is a manual attached to the kit that explains every step required to build the robot properly.
 
